@@ -1,0 +1,142 @@
+/* Importar tipografía moderna Inter desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Reset global para consistencia visual */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Cuerpo con fondo degradado profesional y centrado absoluto */
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 50%, #1e3a8a 0%, #0f172a 100%); /* Degradado de azul profundo a azul noche */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+/* Tarjeta contenedora del formulario (Efecto elegante) */
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    border-radius: 16px;
+    /* Sombra suave y sofisticada en capas */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 
+                0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+/* Encabezado del Formulario */
+h2 {
+    color: #0f172a; /* Texto oscuro e imponente */
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+/* Subtexto aclaratorio para darle aspecto de app real */
+.subtitle {
+    display: block;
+    color: #64748b; /* Gris slate suave */
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 32px;
+    font-weight: 400;
+}
+
+/* Grupos de formularios */
+.form-group {
+    margin-bottom: 24px;
+}
+
+/* Etiquetas del formulario */
+label {
+    display: block;
+    color: #334155; /* Gris oscuro legible */
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Entradas de texto e email */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    color: #0f172a;
+    background-color: #f8fafc; /* Fondo gris-azul muy sutil */
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Efecto focus interactivo (Azul tecnológico) */
+input[type="text"]:focus,
+input[type="email"]:focus {
+    background-color: #ffffff;
+    border-color: #2563eb; /* Azul eléctrico */
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* Marcador de posición (Placeholder) */
+input::placeholder {
+    color: #94a3b8;
+}
+
+/* Botón de acción principal */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #2563eb; /* Azul primario brillante */
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8; /* Tono más oscuro al pasar el cursor */
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Contenedor de enlaces inferiores */
+.links-container {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #f1f5f9;
+    text-align: center;
+}
+
+/* Enlace GET */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    display: inline-block;
+}
+
+a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
